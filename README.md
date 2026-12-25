@@ -17,6 +17,7 @@
 |---|---|
 | ![Rear, street](images/street_rear.jpg) | ![Front, night](images/night_front.jpg) |
 | ![Rear, night](images/night_rear.jpg) | ![Studio](images/studio.jpg) |
+| ![Cabin](images/cabin.jpg) | ![Seats](images/seats.jpg) |
 
 <sub>Blender renders of the car model. The game looks a bit different. / Rendery modelu z Blendera. W grze auto wygląda trochę inaczej.</sub>
 
